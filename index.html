@@ -8,7 +8,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
         <!-- Site Metas -->
         <meta name="keywords" content="computer engineering, fundamentals, html, css, web design" />
-        <meta name="description" content="My first web page  for Fundamentals of Computer Engineering subject" />
+        <meta name="description" content="My first web page for Fundamentals of Computer Engineering subject" />
         <meta name="author" content="Amós Fernández Cortizas" />
 
         <title>Fundamentals of Computer Engineering</title>
@@ -206,7 +206,20 @@
                 .content h1 {
                     font-size: 2rem;
                 }
-            }
+            }    
+                .about {
+                    padding: 60px 20px;
+                    text-align: center;
+                    max-width: 700px;
+                }
+                .about h2 {
+                    margin-top: 0;
+                    color: #1a1a2e;
+                }   
+                /* Evita que la cabecera fija tape el título al bajar */
+                #about, #contact {
+                    scroll-margin-top: 80px;
+                }
 
     </style>
 </head>
@@ -216,8 +229,8 @@
         <div class="header-title">Fundamentals of Computer Engineering</div>
         <nav>
             <a href="#" class="active">Home</a>
-            <a href="#">About</a>
-            <a href="#">Contact</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
         </nav>
         </div>
     </header>
@@ -225,9 +238,13 @@
         <div class="content">
         <h1>Welcome to my First Web Page</h1>
         <p>Hello, this is my fist website, built using HTML and CSS and hosted on git hub.</p>
-        <a href="#" class="btn">Explore</a>
+        <a href="https://github.com/amos-fernandez-cortizas/my_first_web_page_2026" class="btn" target="_blank" rel="noopener">View on Github</a>
         </div>
-        <div class="menu">
+            <section class="about" id="about">
+        <h2>About me</h2>
+        <p>Hi, I'm Amós Fernández, a computer engineering student. I'm learning HTML, CSS and Git, and this is my first website.</p>
+         </section>
+        <div class="menu" id="contact">
         <div class="menu-content">
             <div class="menu-item">
             <img src="./images/location-white.png" alt="Location Icon" class="menu-icon">
@@ -239,7 +256,7 @@
             </div>
             <div class="menu-item">
             <img src="./images/envelope-white.png" alt="Email Icon" class="menu-icon">
-            <p>demo@gmail.com</p>
+            <p><a href="mailto:correo@ejemplo.com" style="color: white;">demo@gmail.com</a></p>
             </div>
         </div>
         </div>
