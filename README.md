@@ -8,3 +8,4 @@ this is the repository of the activity III.
 - Added footer and header.
 - Added images for content section.
 - Added content and menu.
+- Added somethings to improve the website.

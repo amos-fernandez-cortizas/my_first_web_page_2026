@@ -1,167 +1,251 @@
 <!DOCTYPE html>
-<html>
-<head>
-  <!-- Basic -->
-  <meta charset="utf-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  <!-- Mobile Metas -->
-  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-  <!-- Site Metas -->
-  <meta name="keywords" content="" />
-  <meta name="description" content="" />
-  <meta name="author" content="" />
+    <html>
+    <head>
+        <!-- Basic -->
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <!-- Mobile Metas -->
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <!-- Site Metas -->
+        <meta name="keywords" content="computer engineering, fundamentals, html, css, web design" />
+        <meta name="description" content="My first web page  for Fundamentals of Computer Engineering subject" />
+        <meta name="author" content="Amós Fernández Cortizas" />
 
-  <title>Fundamentals of Computer Engineering</title>
-  <style>
+        <title>Fundamentals of Computer Engineering</title>
+        <style>
 
-    body {
-        margin: 0;
-        font-family: Arial, sans-serif;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-    }
+            body {
+                margin: 0;
+                font-family: Arial, sans-serif;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
 
-    .container {
-        max-width: 1000px;
-        width: 100%;
-        margin: 0 auto;
-    }
+            .container {
+                max-width: 1000px;
+                width: 100%;
+                margin: 0 auto;
+            }
 
-    header {
-        background-color: #333;
-        color: white;
-        padding: 20px 0;
-        text-align: center;
-    }
+            header {
+                background-color: #333;
+                color: white;
+                padding: 20px 0;
+                text-align: center;
+            }
 
-    .header-content {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-    }
+            .header-content {
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+            }
 
-    .header-title {
-        font-size: 1.5rem;
-        padding-left: 20px;
-    }
+            .header-title {
+                font-size: 1.5rem;
+                padding-left: 20px;
+            }
 
-    nav {
-        display: flex;
-        gap: 20px;
-    }
+            nav {
+                display: flex;
+                gap: 20px;
+            }
 
-    nav a {
-        color: white;
-        text-decoration: none;
-        font-size: 1rem;
-        padding: 5px 10px;
-        border-radius: 5px;
-        transition: background-color 0.3s;
-    }
+            nav a {
+                color: white;
+                text-decoration: none;
+                font-size: 1rem;
+                padding: 5px 10px;
+                border-radius: 5px;
+                transition: background-color 0.3s;
+            }
 
-    nav a:hover {
-        background-color: #555;
-    }
+            nav a:hover {
+                background-color: #555;
+            }
 
-    nav a.active {
-        background-color: red;
-        color: white;
-    }
+            nav a.active {
+                background-color: red;
+                color: white;
+            }
 
-    .footer-section {
-        max-width: 1000px;
-        width: 100%;
-        background-color: #333;
-        color: white;
-        text-align: center;
-    }
+            .footer-section {
+                max-width: 1000px;
+                width: 100%;
+                background-color: #333;
+                color: white;
+                text-align: center;
+            }
 
-    .footer-section a {
-        color: red;
-        text-decoration: none;
-    }
+            .footer-section a {
+                color: red;
+                text-decoration: none;
+            }
 
-    .footer-section a:hover {
-        text-decoration: underline;
-    }
+            .footer-section a:hover {
+                text-decoration: underline;
+            }
 
-    .content {
-        height: 800px;
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: center;
-        background-color: #f5f5f5;
-    }
+            .content {
+                height: 800px;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                background-color: #f5f5f5;
+            }
 
-    .menu {
-        background-color: #1a1a2e;
-        color: white;
-        padding: 20px 0;
-        text-align: center;
-    }
+            .menu {
+                background-color: #1a1a2e;
+                color: white;
+                padding: 20px 0;
+                text-align: center;
+            }
 
-    .menu-content {
-        display: flex;
-        justify-content: center;
-        gap: 50px;
-        align-items: center;
-    }
+            .menu-content {
+                display: flex;
+                justify-content: center;
+                gap: 50px;
+                align-items: center;
+            }
 
-    .menu-item {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-    }
+            .menu-item {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
 
-    .menu-item p {
-        margin: 10px 0 0;
-        font-size: 14px;
-    }
+            .menu-item p {
+                margin: 10px 0 0;
+                font-size: 14px;
+            }
 
-    .menu-icon {
-        width: 40px;
-        height: 40px;
-    }
+            .menu-icon {
+                width: 40px;
+                height: 40px;
+            }
 
-  </style>
+                /* ===== Aditions ===== */
+            html {
+                scroll-behavior: smooth;
+            }
+
+            /* Scroll bar */
+            header {
+                position: sticky;
+                top: 0;
+                z-index: 10;
+                box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+            }
+
+            /* Main section color */
+            .content {
+                height: auto;
+                min-height: 500px;
+                padding: 40px 20px;
+                background: linear-gradient(135deg, #1a1a2e, #16213e, #e94560);
+                color: white;
+                text-align: center;
+            }
+
+            .content h1 {
+                font-size: 3rem;
+                margin: 0 0 15px;
+                animation: fadeIn 1.2s ease;
+            }
+
+            .content p {
+                max-width: 600px;
+                font-size: 1.1rem;
+                animation: fadeIn 1.6s ease;
+            }
+
+            /* Buttom */
+            .btn {
+                display: inline-block;
+                margin-top: 25px;
+                padding: 12px 28px;
+                background-color: red;
+                color: white;
+                text-decoration: none;
+                border-radius: 25px;
+                font-weight: bold;
+                transition: transform 0.3s, background-color 0.3s;
+            }
+
+            .btn:hover {
+                background-color: #ff4d4d;
+                transform: scale(1.08);
+            }
+
+            /* Iconos del menú con efecto al pasar el ratón */
+            .menu-item {
+                transition: transform 0.3s;
+            }
+
+            .menu-item:hover {
+                transform: translateY(-6px);
+            }
+
+            /* Animación de entrada */
+            @keyframes fadeIn {
+                from { opacity: 0; transform: translateY(20px); }
+                to   { opacity: 1; transform: translateY(0); }
+            }
+
+            /* Adaptación a móvil */
+            @media (max-width: 600px) {
+                .header-content {
+                    flex-direction: column;
+                    gap: 10px;
+                }
+                .menu-content {
+                    flex-direction: column;
+                    gap: 25px;
+                }
+                .content h1 {
+                    font-size: 2rem;
+                }
+            }
+
+    </style>
 </head>
 <body>
-  <header class="container">
-    <div class="header-content">
-      <div class="header-title">Webpage Header</div>
-      <nav>
-        <a href="#" class="active">Home</a>
-        <a href="#">About</a>
-        <a href="#">Contact</a>
-      </nav>
-    </div>
-  </header>
-    <main class="container">
-    <div class="content">
-      <h1>Welcome to the Webpage</h1>
-      <p>This is the central area of the webpage where you can include your content.</p>
-    </div>
-    <div class="menu">
-      <div class="menu-content">
-        <div class="menu-item">
-          <img src="./images/location-white.png" alt="Location Icon" class="menu-icon">
-          <p>Location</p>
+    <header class="container">
+        <div class="header-content">
+        <div class="header-title">Fundamentals of Computer Engineering</div>
+        <nav>
+            <a href="#" class="active">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
         </div>
-        <div class="menu-item">
-          <img src="./images/telephone-white.png" alt="Phone Icon" class="menu-icon">
-          <p>+02 1234567890</p>
+    </header>
+        <main class="container">
+        <div class="content">
+        <h1>Welcome to my First Web Page</h1>
+        <p>Hello, this is my fist website, built using HTML and CSS and hosted on git hub.</p>
+        <a href="#" class="btn">Explore</a>
         </div>
-        <div class="menu-item">
-          <img src="./images/envelope-white.png" alt="Email Icon" class="menu-icon">
-          <p>demo@gmail.com</p>
+        <div class="menu">
+        <div class="menu-content">
+            <div class="menu-item">
+            <img src="./images/location-white.png" alt="Location Icon" class="menu-icon">
+            <p>Location</p>
+            </div>
+            <div class="menu-item">
+            <img src="./images/telephone-white.png" alt="Phone Icon" class="menu-icon">
+            <p>+02 1234567890</p>
+            </div>
+            <div class="menu-item">
+            <img src="./images/envelope-white.png" alt="Email Icon" class="menu-icon">
+            <p>demo@gmail.com</p>
+            </div>
         </div>
-      </div>
-    </div>
-  </main>
-  <footer class="footer-section">
-    <p>&copy; 2024 All Rights Reserved. Design by <a href="#">Moisés Martínez</a></p>
-  </footer>
+        </div>
+    </main>
+    <footer class="footer-section">
+        <p>&copy; 2026 All Rights Reserved. Design by <a href="#">Amós Fernández Cortizas</a></p>
+    </footer>
 </body>
 </html>
